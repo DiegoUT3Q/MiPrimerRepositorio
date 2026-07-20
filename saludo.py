@@ -1,3 +1,8 @@
 nombre = input("Ingresa tu nombre: ")
-edad = input("Ingresa tu edad: ")
+while True:
+    try:
+        edad = int(input("Ingresa tu edad: "))
+        break
+    except ValueError:
+        print("Edad debe ser un número.")
 print(f"Hola {nombre}, tienes {edad} años.")
