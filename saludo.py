@@ -5,4 +5,7 @@ while True:
         break
     except ValueError:
         print("Edad debe ser un número.")
-print(f"Hola {nombre}, tienes {edad} años.")
+print("="*30)
+print(f"  Hola {nombre}, bienvenido!")
+print(f"  Tienes {edad} años.")
+print("="*30)
